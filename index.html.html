@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Mộc Nam Hưng - Chuyên cung cấp các loại hòm</title>
+<title>Chuyên cung cấp các loại hòm</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,700;1,600&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
@@ -104,6 +104,69 @@ body, h1, h2, p, span, a, input, button {
     transform: scale(-1, -1);
 }
 
+/* HEADER */
+.brand {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px 8px 17px;
+    border-bottom: 2px solid #d8ad35;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+.brand-logo {
+    width: clamp(150px, 18vw, 200px);
+    height: clamp(150px, 18vw, 200px);
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand-copy h1 {
+    margin: 0;
+    font-family: "Alex Brush", "Pinyon Script", "Great Vibes", cursive;
+    font-size: clamp(44px, 8vw, 72px);
+    letter-spacing: 1.5px;
+    font-weight: 400;
+    line-height: 1.05;
+    text-transform: none;
+    color: #9e2a12;
+    text-shadow:
+        0 1px 0 rgba(255, 252, 240, 0.95),
+        0 2px 6px rgba(122, 28, 10, 0.18);
+}
+
+.brand-copy .tagline {
+    margin: 8px 0 5px;
+    font-size: clamp(12px, 2vw, 16px);
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.phones {
+    margin: 0;
+    font-size: clamp(14px, 2.2vw, 19px);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* NGÂN HÀNG */
+.bank-info {
+    margin-top: 8px;
+    text-align: center;
+}
+
+.bank-info p {
+    margin: 2px 0;
+    font-size: clamp(12px, 1.7vw, 15px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
 /* SẢN PHẨM */
 .product {
     position: relative;
@@ -153,14 +216,6 @@ body, h1, h2, p, span, a, input, button {
     line-height: 1.5;
 }
 
-.price {
-    color: #71360e;
-    margin-top: 10px !important;
-    font-size: clamp(19px, 2.3vw, 24px) !important;
-    font-weight: 700 !important;
-    white-space: nowrap;
-}
-
 /* HOA VĂN Ở GIỮA PHÍA TRÊN ẢNH */
 .ornament {
     position: relative;
@@ -205,7 +260,40 @@ body, h1, h2, p, span, a, input, button {
     .catalog {
         padding: 18px 11px 24px;
     }
-.product {
+
+    .brand {
+        gap: 9px;
+        padding: 16px 4px 13px;
+    }
+
+    .brand-logo {
+        width: 108px;
+        height: 108px;
+    }
+
+    .brand-copy h1 {
+        font-size: clamp(32px, 9.5vw, 48px);
+        letter-spacing: 1px;
+    }
+
+    .brand-copy .tagline {
+        font-size: 10px;
+    }
+
+    .phones {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .bank-info {
+        margin-top: 6px;
+    }
+
+    .bank-info p {
+        font-size: 11px;
+    }
+
+    .product {
         grid-template-columns: 1fr;
         gap: 10px;
         margin-bottom: 20px;
@@ -229,10 +317,6 @@ body, h1, h2, p, span, a, input, button {
 
     .details p {
         font-size: 14px;
-    }
-
-    .price {
-        font-size: 19px !important;
     }
 
     /* ĐIỆN THOẠI: HOA VĂN GIỮA ẢNH */
@@ -364,7 +448,39 @@ body, h1, h2, p, span, a, input, button {
         <circle cx="56" cy="27" r="2.4" fill="#fff4bc"/>
         <circle cx="27" cy="56" r="2.4" fill="#fff4bc"/>
     </svg></div>
-<!-- SẢN PHẨM 01: Mẫu Trai Trạm -->
+
+    <!-- THƯƠNG HIỆU -->
+    <header class="brand">
+
+        <img
+            class="brand-logo"
+            src="logo-nh.png"
+            alt="Logo NH"
+        >
+
+        <div class="brand-copy">
+
+            
+
+            <p class="tagline">
+                Chuyên cung cấp các loại hòm
+            </p>
+
+            <p class="phones">
+                ☎ 0911 371 990
+            </p>
+
+            <div class="bank-info">
+                <p>BIDV: 8859088888</p>
+                <p>MBBANK: 0911371990</p>
+                <p>Chủ tài khoản: NGUYỄN VĂN NAM</p>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- SẢN PHẨM 01: Mẫu Trai Trạm -->
     <section class="product">
 
         <img src="traicham.jpg" alt="Mẫu Trai Trạm">
@@ -376,8 +492,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Trai</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 19.500.000 Đ</p>
 
         </div>
 
@@ -398,8 +512,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 18.800.000 Đ</p>
-
         </div>
 
     </section>
@@ -418,8 +530,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Căm Xe</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 14.500.000 Đ</p>
 
         </div>
 
@@ -440,8 +550,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 13.000.000 Đ</p>
-
         </div>
 
     </section>
@@ -460,8 +568,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Sao Cát</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 11.000.000 Đ</p>
 
         </div>
 
@@ -482,8 +588,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 11.000.000 Đ</p>
-
         </div>
 
     </section>
@@ -502,8 +606,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Sao Cát</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 10.000.000 Đ</p>
 
         </div>
 
@@ -524,8 +626,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m10 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 9.700.000 Đ</p>
-
         </div>
 
     </section>
@@ -545,8 +645,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Xà Cừ</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 9.800.000 Đ</p>
 
         </div>
 
@@ -570,8 +668,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 8.500.000 Đ</p>
-
         </div>
 
     </section>
@@ -592,8 +688,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Xà Cừ</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 8.500.000 Đ</p>
 
         </div>
 
@@ -616,8 +710,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 7.500.000 Đ</p>
-
         </div>
 
     </section>
@@ -639,8 +731,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m05 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 7.200.000 Đ</p>
-
         </div>
 
     </section>
@@ -659,8 +749,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Xà Cừ</p>
 
             <p>Kích thước: Cao 1m - Ngang/Dài chưa cập nhật</p>
-
-            <p class="price">GIÁ: 6.800.000 Đ</p>
 
         </div>
 
@@ -683,8 +771,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 7.500.000 Đ</p>
-
         </div>
 
     </section>
@@ -706,8 +792,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m10 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 7.200.000 Đ</p>
-
         </div>
 
     </section>
@@ -728,8 +812,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Dầu</p>
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
-
-            <p class="price">GIÁ: 6.800.000 Đ</p>
 
         </div>
 
@@ -753,8 +835,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 6.500.000 Đ</p>
-
         </div>
 
     </section>
@@ -776,8 +856,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
-            <p class="price">GIÁ: 6.300.000 Đ</p>
-
         </div>
 
     </section>
@@ -798,8 +876,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ Dầu</p>
 
             <p>Kích thước: Cao 1m - Ngang/Dài chưa cập nhật</p>
-
-            <p class="price">GIÁ: 6.000.000 Đ</p>
 
         </div>
 
@@ -824,8 +900,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 4.800.000 Đ</p>
-
         </div>
 
     </section>
@@ -848,8 +922,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 1m20 - Ngang 80cm - Dài 2m08</p>
 
             <p>Nắp: Nắp 3 múi bằng</p>
-
-            <p class="price">GIÁ: 4.800.000 Đ</p>
 
         </div>
 
@@ -874,8 +946,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 4.800.000 Đ</p>
-
         </div>
 
     </section>
@@ -899,8 +969,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 4.500.000 Đ</p>
-
         </div>
 
     </section>
@@ -922,8 +990,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Kích thước: Chưa cập nhật</p>
 
-            <p class="price">GIÁ: 5.100.000 Đ</p>
-
         </div>
 
     </section>
@@ -944,8 +1010,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Chất liệu: Gỗ công nghiệp MDF</p>
 
             <p>Kích thước: Chưa cập nhật</p>
-
-            <p class="price">GIÁ: 4.600.000 Đ</p>
 
         </div>
 
@@ -970,8 +1034,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 4.100.000 Đ</p>
-
         </div>
 
     </section>
@@ -994,8 +1056,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 1m15 - Ngang 80cm - Dài 2m08</p>
 
             <p>Nắp: Nắp 3 múi tròn</p>
-
-            <p class="price">GIÁ: 3.600.000 Đ</p>
 
         </div>
 
@@ -1020,8 +1080,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 3.400.000 Đ</p>
-
         </div>
 
     </section>
@@ -1044,8 +1102,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 1m05 - Ngang 76cm - Dài 2m08</p>
 
             <p>Nắp: Nắp 3 múi tròn</p>
-
-            <p class="price">GIÁ: 3.700.000 Đ</p>
 
         </div>
 
@@ -1070,8 +1126,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 3.300.000 Đ</p>
-
         </div>
 
     </section>
@@ -1095,8 +1149,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp 3 múi tròn</p>
 
-            <p class="price">GIÁ: 3.300.000 Đ</p>
-
         </div>
 
     </section>
@@ -1118,8 +1170,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 1m05 - Ngang 76cm - Dài 2m08</p>
 
             <p>Nắp: Nắp 3 múi tròn</p>
-
-            <p class="price">GIÁ: 3.100.000 Đ</p>
 
         </div>
 
@@ -1144,8 +1194,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Tròn</p>
 
-            <p class="price">GIÁ: 3.100.000 Đ</p>
-
         </div>
 
     </section>
@@ -1169,8 +1217,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Tròn</p>
 
-            <p class="price">GIÁ: 3.100.000 Đ</p>
-
         </div>
 
     </section>
@@ -1192,8 +1238,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 98cm - Ngang 76cm - Dài 2m08</p>
 
             <p>Nắp: Nắp Tròn</p>
-
-            <p class="price">GIÁ: 2.900.000 Đ</p>
 
         </div>
 
@@ -1218,8 +1262,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Bằng</p>
 
-            <p class="price">GIÁ: 2.700.000 Đ</p>
-
         </div>
 
     </section>
@@ -1243,8 +1285,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Bằng</p>
 
-            <p class="price">GIÁ: 2.700.000 Đ</p>
-
         </div>
 
     </section>
@@ -1266,8 +1306,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 85cm - Ngang 70cm - Dài 2m05</p>
 
             <p>Nắp: Nắp Bằng</p>
-
-            <p class="price">GIÁ: 2.500.000 Đ</p>
 
         </div>
 
@@ -1292,8 +1330,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Bằng</p>
 
-            <p class="price">GIÁ: 2.600.000 Đ</p>
-
         </div>
 
     </section>
@@ -1317,8 +1353,6 @@ body, h1, h2, p, span, a, input, button {
 
             <p>Nắp: Nắp Bằng</p>
 
-            <p class="price">GIÁ: 2.600.000 Đ</p>
-
         </div>
 
     </section>
@@ -1341,8 +1375,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 79cm - Ngang 68cm - Dài 2m03</p>
 
             <p>Nắp: Nắp Bằng</p>
-
-            <p class="price">GIÁ: 2.400.000 Đ</p>
 
         </div>
 
@@ -1369,8 +1401,6 @@ body, h1, h2, p, span, a, input, button {
             <p>Kích thước: Cao 65cm - Ngang 65cm - Dài 2m</p>
 
             <p>Nắp: Nắp Bằng</p>
-
-            <p class="price">GIÁ: 2.000.000 Đ</p>
 
         </div>
 
